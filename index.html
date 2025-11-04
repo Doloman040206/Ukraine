@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Моя країна — Україна</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="hero" id="home">
+    <div class="overlay"></div>
+    <div class="hero-content container">
+      <h1>Моя країна — Україна</h1>
+      <p>Історія, природа, культура та регіони моєї Батьківщини.</p>
+      <a href="#about" class="btn">Дізнатись більше</a>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <h2>Про Україну</h2>
+        <p>Україна — найбільша країна Європи, з багатою історією, глибокими традиціями та різноманітною природою. Від Карпатських гір до Чорного моря — кожен куточок країни має свою унікальність.</p>
+        <p>Моя держава славиться гостинністю, креативністю та силою духу. Українська культура — це поєднання давніх звичаїв і сучасного розвитку.</p>
+      </div>
+      <img src="img/1.png" alt="Карта України">
+    </div>
+  </section>
+
+  <section id="regions" class="section light">
+    <div class="container">
+      <h2>Регіони України</h2>
+      <p>Обери область або скористайся пошуком, щоб дізнатись цікаві факти.</p>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Пошук за назвою або фактом">
+        <select id="filter">
+          <option value="all">Всі регіони</option>
+          <option value="west">Захід</option>
+          <option value="center">Центр</option>
+          <option value="east">Схід</option>
+          <option value="south">Південь</option>
+        </select>
+        <button id="clear" class="btn">Скинути</button>
+      </div>
+      <p class="muted">Знайдено: <span id="count">0</span></p>
+      <div id="cards" class="cards"></div>
+    </div>
+  </section>
+
+  <section id="culture" class="section">
+    <div class="container">
+      <h2>Культура та традиції</h2>
+      <div class="culture-grid">
+        <article>
+          <img src="img/2.jpg" alt="Вишиванка">
+          <h3>Вишиванка</h3>
+          <p>Символ духовної краси мого народу, національної ідентичності та любові до рідного краю.</p>
+        </article>
+        <article>
+          <img src="img/3.jfif" alt="Борщ">
+          <h3>Борщ</h3>
+          <p>Національна страва, що стала всесвітнім символом гостинності та кулінарної майстерності.</p>
+        </article>
+        <article>
+          <img src="img/4.jpg" alt="Петриківський розпис">
+          <h3>Петриківський розпис</h3>
+          <p>Неповторне мистецтво декорування, що увійшло до спадщини ЮНЕСКО.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nature" class="section light">
+    <div class="container">
+      <h2>Природа України</h2>
+      <div class="nature-grid">
+        <div><img src="img/5.jpg" alt="Карпати"><h3>Карпати</h3><p>Гори, що дарують спокій, натхнення і гарний настрій усім.</p></div>
+        <div><img src="img/6.jpg" alt="Дніпро"><h3>Дніпро</h3><p>Головна ріка України, її гордість та могутність.</p></div>
+        <div><img src="img/7.jpg" alt="Одеса"><h3>Одеса</h3><p>Перлина біля моря, центр відпочинку і гумору.</p></div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="symbols" class="section">
+    <div class="container">
+      <h2>Національні символи</h2>
+      <div class="symbols-grid">
+        <div><strong>Прапор:</strong> жовто-блакитний — пшениця і небо.</div>
+        <div><strong>Герб:</strong> тризуб — знак княжої влади.</div>
+        <div><strong>Гімн:</strong> «Ще не вмерла Україна».</div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-flex">
+      <p>© <span id="year"></span> Моя країна — Україна</p>
+      <a href="https://mail.google.com/mail/?view=cm&to=dolomanmaksim06@gmail.com" target="_blank">Написати лист</a>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
